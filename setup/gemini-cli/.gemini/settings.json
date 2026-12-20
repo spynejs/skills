@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "spynejs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "spyne-cli",
+        "mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "spynejs": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "spyne-cli",
+        "mcp"
+      ]
+    }
+  }
+}

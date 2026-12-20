@@ -1,0 +1,58 @@
+# SpyneJS skills
+
+Agent skills, a Kiro power and MCP setup files for working on a SpyneJS application.
+
+## Skills
+
+| Skill | Use |
+|---|---|
+| `spynejs-create-app` | Create a SpyneJS application. |
+| `spynejs-build` | Write or change SpyneJS code under the SpyneJS Grammar. |
+| `spynejs-design-systems` | Add or change a component in an application made in Material Design 3, the Carbon-based design or Bootstrap 5. |
+| `spynejs-deploy` | Build an application for deployment, and the serving rules a host must follow. |
+
+Install them into a project:
+
+```bash
+npx skills add spynejs/skills
+```
+
+The installer asks which skills and which agents. To install all four for one agent without questions:
+
+```bash
+npx skills add spynejs/skills --skill '*' --agent claude-code --yes
+```
+
+## The MCP server
+
+The skills name the tools of the SpyneJS MCP server, which is part of `spyne-cli` and starts with `npx -y spyne-cli mcp`. Each skill also gives the command to run where the server is not connected.
+
+`setup/` has one file per agent, in the shape and at the path that agent reads. Copy the file into a project, or merge its `spynejs` entry into the file the project already has.
+
+| Agent | File | Or the command |
+|---|---|---|
+| Claude Code | `setup/claude-code/.mcp.json` | `claude mcp add --transport stdio spynejs -- npx -y spyne-cli mcp` |
+| Cursor | `setup/cursor/.cursor/mcp.json` | |
+| VS Code | `setup/vscode/.vscode/mcp.json` | |
+| Kiro | `setup/kiro/.kiro/settings/mcp.json` | |
+| Gemini CLI | `setup/gemini-cli/.gemini/settings.json` | |
+| Codex | `setup/codex/.codex/config.toml` | `codex mcp add spynejs -- npx -y spyne-cli mcp` |
+| OpenCode | `setup/opencode/opencode.jsonc` | `opencode mcp add spynejs -- npx -y spyne-cli mcp` |
+
+Add `--read-only` after `mcp` to leave out `create_app`, the one tool that makes a project.
+
+## The Kiro power
+
+This repository is also a Kiro power: `plugin.json`, `mcp.json`, `dev.kiro/` and `skills/`. In Kiro, open the Powers panel, choose "Add Custom Power", then "Import power from a repository URL", and give `https://github.com/spynejs/skills`.
+
+## Tested
+
+| Agent | Version | Date | What was run |
+|---|---|---|---|
+| Claude Code | 2.1.353 | 2026-12-19 | `skills` 1.11.0 installed the four skills into a project. With them and the MCP server, the agent created an application, added a page, and `run_checks` passed. |
+
+Not tested: Kiro (the power and the setup file), Cursor, VS Code, Gemini CLI, Codex, OpenCode, Windsurf. No setup file is given for Windsurf.
+
+## Editing
+
+Each topic is one file in `topics/`. `node scripts/build.mjs` writes `skills/`, `dev.kiro/`, `mcp.json` and `setup/` from them, and `node scripts/build.mjs --check` fails when a generated file is out of date. Do not edit a generated file.

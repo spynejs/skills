@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "servers": {
+      "spynejs": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "spyne-cli",
+          "mcp"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "spynejs",
+  "version": "0.1.0",
+  "description": "The SpyneJS MCP server, with steering for creating a SpyneJS application, writing its code under the SpyneJS Grammar, working with its design system and deploying it.",
+  "author": {
+    "name": "SpyneJS",
+    "url": "https://spynejs.com"
+  },
+  "keywords": ["spynejs", "spyne", "spyne-cli", "viewstream", "application shell"],
+  "homepage": "https://spynejs.com",
+  "repository": "https://github.com/spynejs/skills"
+}
