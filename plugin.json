@@ -7,7 +7,14 @@
     "name": "SpyneJS",
     "url": "https://spynejs.com"
   },
-  "keywords": ["spynejs", "spyne", "spyne-cli", "viewstream", "application shell"],
+  "keywords": [
+    "spynejs",
+    "spyne",
+    "spyne-cli",
+    "viewstream",
+    "application shell"
+  ],
   "homepage": "https://spynejs.com",
-  "repository": "https://github.com/spynejs/skills"
+  "repository": "https://github.com/spynejs/skills",
+  "license": "MIT"
 }
