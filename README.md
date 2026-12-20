@@ -50,8 +50,9 @@ This repository is also a Kiro power: `plugin.json`, `mcp.json`, `dev.kiro/` and
 | Agent | Version | Date | What was run |
 |---|---|---|---|
 | Claude Code | 2.1.353 | 2026-12-19 | `skills` 1.11.0 installed the four skills into a project. With them and the MCP server, the agent created an application, added a page, and `run_checks` passed. |
+| Kiro | not recorded | 2026-12-20 | The power was installed from this repository's URL, and a chat called a tool of the MCP server. Run by a maintainer; nothing more of it was recorded. |
 
-Not tested: Kiro (the power and the setup file), Cursor, VS Code, Gemini CLI, Codex, OpenCode, Windsurf. No setup file is given for Windsurf.
+Not tested: Kiro's setup file and whether its steering files load, Cursor, VS Code, Gemini CLI, Codex, OpenCode, Windsurf. No setup file is given for Windsurf.
 
 ## Editing
 
