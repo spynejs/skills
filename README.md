@@ -41,6 +41,8 @@ The skills name the tools of the SpyneJS MCP server, which is part of `spyne-cli
 
 Add `--read-only` after `mcp` to leave out `create_app`, the one tool that makes a project.
 
+Kiro starts the server from its file only in a folder it trusts and with MCP enabled; until then it loads nothing and reports no error.
+
 ## The Kiro power
 
 This repository is also a Kiro power: `plugin.json`, `mcp.json`, `dev.kiro/` and `skills/`. In Kiro, open the Powers panel, choose "Add Custom Power", then "Import power from a repository URL", and give `https://github.com/spynejs/skills`.
@@ -51,8 +53,9 @@ This repository is also a Kiro power: `plugin.json`, `mcp.json`, `dev.kiro/` and
 |---|---|---|---|
 | Claude Code | 2.1.353 | 2026-12-19 | `skills` 1.11.0 installed the four skills into a project. With them and the MCP server, the agent created an application, added a page, and `run_checks` passed. |
 | Kiro | not recorded | 2026-12-20 | The power was installed from this repository's URL, and a chat called a tool of the MCP server. Run by a maintainer; nothing more of it was recorded. |
+| Kiro | 1.7.61 | 2026-12-21 | In a folder holding `setup/kiro/.kiro/settings/mcp.json` and the four files of `dev.kiro/steering/` copied to `.kiro/steering/`, Kiro connected to the server and listed its seven tools, and listed the four steering files under the workspace. No chat was run. |
 
-Not tested: Kiro's setup file and whether its steering files load, Cursor, VS Code, Gemini CLI, Codex, OpenCode, Windsurf. No setup file is given for Windsurf.
+Not tested: whether Kiro brings a steering file into a chat, whether the power installs its steering files, Cursor, VS Code, Gemini CLI, Codex, OpenCode, Windsurf. No setup file is given for Windsurf.
 
 ## Editing
 
