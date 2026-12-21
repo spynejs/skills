@@ -1,6 +1,6 @@
 # SpyneJS skills
 
-Agent skills, a Kiro power and MCP setup files for working on a SpyneJS application.
+Agent skills, a Kiro power and MCP setup files for coding agents working on a SpyneJS frontend application.
 
 ## Skills
 
